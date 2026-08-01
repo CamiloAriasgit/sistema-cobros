@@ -178,7 +178,7 @@ export function AppLayout({ children }: AppLayoutProps) {
 
       {/* ==================== MOBILE BOTTOM NAVIGATION ==================== */}
       <nav className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white/90 dark:bg-neutral-900/90 backdrop-blur-lg border-t border-neutral-200/80 dark:border-neutral-800 px-2 py-2 flex justify-around items-center">
-        {navItems.slice(0, 4).map((item) => {
+        {navItems.slice(0, 5).map((item) => {
           const Icon = item.icon;
           const isActive = pathname.startsWith(item.href);
           return (
